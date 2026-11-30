@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Keyline Icons", "description": "Open-source library of 2,380 icons for shadcn/ui in four styles with rounded or sharp corners", "url": "https://keylineicons.com", "image": "assets/tools/keyline-icons-thumb.webp", "categories": ["Design", "Design Resources","Coding"]},
   {"title": "Gems", "description": "Hand-picked directory of well-designed tools, UI components, portfolios and websites for product designers", "url": "https://gems.design/", "image": "assets/tools/gems-design-thumb.webp", "categories": ["Inspiration", "Design Resources","Design"]},
   {"title": "Torph", "description": "Dependency-free animated text morphing component for React, Vue and Svelte", "url": "https://torph.dev/", "image": "assets/tools/torph-thumb.webp", "categories": ["Design", "Design Resources","Coding"]},
   {"title": "East Asian Graphics Archive", "description": "Curated archive of East Asian graphic design, from posters to packaging, filterable by language", "url": "https://eastasiangraphicsarchive.com/", "image": "assets/tools/the-east-asian-graphic-archive-thumb.webp", "categories": ["Inspiration", "Design Resources","Design"]},
