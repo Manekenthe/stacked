@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Button Sounds", "description": "Free collection of 50+ professionally recorded click and toggle sounds for UI, distributed via npm", "url": "https://buttons.joshwcomeau.com/", "image": "assets/tools/button-sounds-thumb.webp", "categories": ["Audio", "Design Resources","Coding"]},
   {"title": "Chimera", "description": "Physically modelled voice synthesizer where every sound comes from a simulated airway", "url": "https://www.chimera.audio/", "image": "assets/tools/chimera-thumb.webp", "categories": ["Audio"]},
   {"title": "Mockreel", "description": "Browser editor that turns screen recordings into 3D device mockup videos with camera moves and MP4 export", "url": "https://mockreel-app.web.app/", "image": "assets/tools/mockreel-thumb.webp", "categories": ["Video", "Design","Marketing"]},
   {"title": "Keyline Icons", "description": "Open-source library of 2,380 icons for shadcn/ui in four styles with rounded or sharp corners", "url": "https://keylineicons.com", "image": "assets/tools/keyline-icons-thumb.webp", "categories": ["Design", "Design Resources","Coding"]},
