@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Letter", "description": "AI platform that runs your website, ships changes as pull requests and lets AI agents query your site directly", "url": "https://letter.dev/", "image": "assets/tools/letter-thumb.webp", "categories": ["AI", "Marketing","Coding"]},
   {"title": "OKpalette", "description": "Perceptual color extraction tool that generates palettes from images, with export to SVG and PNG", "url": "https://okpalette.color.pizza/", "image": "assets/tools/okpalette-thumb.webp", "categories": ["Design", "Design Resources"]},
   {"title": "Tegaki", "description": "Open-source handwriting animation library and generator that writes any font stroke by stroke", "url": "https://tegaki.ink/", "image": "assets/tools/tegaki-thumb.webp", "categories": ["Design", "Design Resources","Coding"]},
   {"title": "Jiggicons", "description": "Library of 6,039 animated SVG icons with spatial audio for React, Vue, SwiftUI and more, with MCP support for coding agents", "url": "https://jiggicons.com/", "image": "assets/tools/jiggicons-thumb.webp", "categories": ["Design", "Design Resources","Coding"]},
