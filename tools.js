@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "EmailOctopus", "description": "Email marketing platform with drag-and-drop editor, automations and segmentation at a lower price than competitors", "url": "https://emailoctopus.com/", "image": "assets/tools/emailOctopus-thumb.webp", "categories": ["Marketing"]},
   {"title": "Button Sounds", "description": "Free collection of 50+ professionally recorded click and toggle sounds for UI, distributed via npm", "url": "https://buttons.joshwcomeau.com/", "image": "assets/tools/button-sounds-thumb.webp", "categories": ["Audio", "Design Resources","Coding"]},
   {"title": "Chimera", "description": "Physically modelled voice synthesizer where every sound comes from a simulated airway", "url": "https://www.chimera.audio/", "image": "assets/tools/chimera-thumb.webp", "categories": ["Audio"]},
   {"title": "Mockreel", "description": "Browser editor that turns screen recordings into 3D device mockup videos with camera moves and MP4 export", "url": "https://mockreel-app.web.app/", "image": "assets/tools/mockreel-thumb.webp", "categories": ["Video", "Design","Marketing"]},
