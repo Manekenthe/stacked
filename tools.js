@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Dither", "description": "Browser tool that converts images and gradients into scalable vector dither patterns with SVG and PNG export", "url": "https://dither.neato.fun/", "image": "assets/tools/dither-thumb.webp", "categories": ["Design", "Design Resources"]},
   {"title": "Gloam", "description": "Interactive data visualization that calculates sunrise, sunset and twilight times for any latitude", "url": "https://gloam.figma.site", "image": "assets/tools/gloam-thumb.webp", "categories": ["Inspiration", "Design"]},
   {"title": "Dots Engine", "description": "Free dot matrix engine for React with 34 patterns for loaders, progress and status marks, installable via shadcn", "url": "https://dotsengine.dev/", "image": "assets/tools/dots-engine-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
   {"title": "Hex", "description": "Open-source local voice dictation for Mac, Windows, Linux and mobile that works offline and keeps audio on your device", "url": "https://anoma.ly/hex/", "image": "assets/tools/hex-thumb.webp", "categories": ["Productivity", "Audio","Privacy & Security"]},
