@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Dots Engine", "description": "Free dot matrix engine for React with 34 patterns for loaders, progress and status marks, installable via shadcn", "url": "https://dotsengine.dev/", "image": "assets/tools/dots-engine-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
   {"title": "Hex", "description": "Open-source local voice dictation for Mac, Windows, Linux and mobile that works offline and keeps audio on your device", "url": "https://anoma.ly/hex/", "image": "assets/tools/hex-thumb.webp", "categories": ["Productivity", "Audio","Privacy & Security"]},
   {"title": "Grid Playground", "description": "Browser-based generator of dot grid patterns with layers, presets and export to HTML, React or PNG", "url": "https://gridplayground.com/", "image": "assets/tools/grid-playground-thumb.webp", "categories": ["Design", "Design Resources","Coding"]},
   {"title": "Letter", "description": "AI platform that runs your website, ships changes as pull requests and lets AI agents query your site directly", "url": "https://letter.dev/", "image": "assets/tools/letter-thumb.webp", "categories": ["AI", "Marketing","Coding"]},
