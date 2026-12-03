@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Jiggicons", "description": "Library of 6,039 animated SVG icons with spatial audio for React, Vue, SwiftUI and more, with MCP support for coding agents", "url": "https://jiggicons.com/", "image": "assets/tools/jiggicons-thumb.webp", "categories": ["Design", "Design Resources","Coding"]},
   {"title": "EmailOctopus", "description": "Email marketing platform with drag-and-drop editor, automations and segmentation at a lower price than competitors", "url": "https://emailoctopus.com/", "image": "assets/tools/emailOctopus-thumb.webp", "categories": ["Marketing"]},
   {"title": "Button Sounds", "description": "Free collection of 50+ professionally recorded click and toggle sounds for UI, distributed via npm", "url": "https://buttons.joshwcomeau.com/", "image": "assets/tools/button-sounds-thumb.webp", "categories": ["Audio", "Design Resources","Coding"]},
   {"title": "Chimera", "description": "Physically modelled voice synthesizer where every sound comes from a simulated airway", "url": "https://www.chimera.audio/", "image": "assets/tools/chimera-thumb.webp", "categories": ["Audio"]},
