@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Amicons", "description": "Handcrafted icon set of 760 icons in 3,040 variants for Figma and SVG, with a free version of 300 icons", "url": "https://amicons.design/", "image": "assets/tools/amicons-thumb.webp", "categories": ["Design", "Design Resources"]},
   {"title": "Dither", "description": "Browser tool that converts images and gradients into scalable vector dither patterns with SVG and PNG export", "url": "https://dither.neato.fun/", "image": "assets/tools/dither-thumb.webp", "categories": ["Design", "Design Resources"]},
   {"title": "Gloam", "description": "Interactive data visualization that calculates sunrise, sunset and twilight times for any latitude", "url": "https://gloam.figma.site", "image": "assets/tools/gloam-thumb.webp", "categories": ["Inspiration", "Design"]},
   {"title": "Dots Engine", "description": "Free dot matrix engine for React with 34 patterns for loaders, progress and status marks, installable via shadcn", "url": "https://dotsengine.dev/", "image": "assets/tools/dots-engine-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
