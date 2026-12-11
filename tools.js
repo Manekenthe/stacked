@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Book of Shapes", "description": "Free library of customizable generative SVG patterns, exportable to Figma", "url": "https://bookofshapes.com/", "image": "assets/tools/book-of-shapes-thumb.webp", "categories": ["Design Resources", "Design","Inspiration"]},
   {"title": "Winkfold", "description": "Open-source library of animated SVG avatars generated from any name", "url": "https://winkfold.akoder.xyz/", "image": "assets/tools/winkfold-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
   {"title": "StackD", "description": "Library of interface components with Figma files and React code that AI agents can install for you", "url": "https://www.stackd.codes", "image": "assets/tools/stackD-thumb.webp", "categories": ["Design Resources", "AI","Coding"]},
   {"title": "Amicons", "description": "Handcrafted icon set of 760 icons in 3,040 variants for Figma and SVG, with a free version of 300 icons", "url": "https://amicons.design/", "image": "assets/tools/amicons-thumb.webp", "categories": ["Design", "Design Resources"]},
