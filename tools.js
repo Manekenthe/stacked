@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Pikaicons", "description": "Hand-drawn library of 7,000+ SVG icons in five styles for Figma and React", "url": "https://pikaicons.com", "image": "assets/tools/pikaicons-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
   {"title": "Squint", "description": "Curated design gallery where your AI agent learns your taste through MCP", "url": "https://squint.to/", "image": "assets/tools/squint-thumb.webp", "categories": ["Inspiration", "Design","AI"]},
   {"title": "Lunicons", "description": "Pixel-perfect SVG icon set in outline, solid and two-tone with Figma plugin and MCP", "url": "https://lunicons.app/", "image": "assets/tools/lunicons-thumb.webp", "categories": ["Design Resources", "Coding","Design"]},
   {"title": "Inkfolk", "description": "Open-source avatar generator and API creating consistent portraits from any name or ID", "url": "https://ink-folk.vercel.app/", "image": "assets/tools/inkfolk-thumb.webp", "categories": ["Design Resources", "Coding","Design"]},
