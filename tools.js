@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Renderlex", "description": "Visual reference library of design terms for prompting image, video and 3D AI tools", "url": "https://renderlex.com/", "image": "assets/tools/renderlex-thumb.webp", "categories": ["AI", "Design Resources","Inspiration","Design"]},
   {"title": "Fluid Functionalism Icons", "description": "Icon set of 1,000+ icons in three corner styles with an agent skill that draws matching new ones", "url": "https://icons.fluidfunctionalism.com/", "image": "assets/tools/fluid-functionalism-icons-thumb.webp", "categories": ["Design Resources", "Design","AI","Coding"]},
   {"title": "iPhone Emulator", "description": "Browser-based emulator of the original 2007 iPhone running iPhone OS 1.0", "url": "https://2007.mobile/", "image": "assets/tools/iphone-emulator-thumb.webp", "categories": ["Inspiration"]},
   {"title": "Pikaicons", "description": "Hand-drawn library of 7,000+ SVG icons in five styles for Figma and React", "url": "https://pikaicons.com", "image": "assets/tools/pikaicons-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
