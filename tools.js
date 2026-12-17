@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "iPhone Emulator", "description": "Browser-based emulator of the original 2007 iPhone running iPhone OS 1.0", "url": "https://2007.mobile/", "image": "assets/tools/iphone-emulator-thumb.webp", "categories": ["Inspiration"]},
   {"title": "Pikaicons", "description": "Hand-drawn library of 7,000+ SVG icons in five styles for Figma and React", "url": "https://pikaicons.com", "image": "assets/tools/pikaicons-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
   {"title": "Squint", "description": "Curated design gallery where your AI agent learns your taste through MCP", "url": "https://squint.to/", "image": "assets/tools/squint-thumb.webp", "categories": ["Inspiration", "Design","AI"]},
   {"title": "Lunicons", "description": "Pixel-perfect SVG icon set in outline, solid and two-tone with Figma plugin and MCP", "url": "https://lunicons.app/", "image": "assets/tools/lunicons-thumb.webp", "categories": ["Design Resources", "Coding","Design"]},
