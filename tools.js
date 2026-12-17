@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Inkfolk", "description": "Open-source avatar generator and API creating consistent portraits from any name or ID", "url": "https://ink-folk.vercel.app/", "image": "assets/tools/inkfolk-thumb.webp", "categories": ["Design Resources", "Coding","Design"]},
   {"title": "Cra", "description": "Free, open-source Arc replacement for macOS with spaces, split view and vertical tabs", "url": "https://crabrowser.app/", "image": "assets/tools/cra-thumb.webp", "categories": ["Productivity","Privacy & Security"]},
   {"title": "Mantras", "description": "Collection of short mantras on craft, focus and making things, from Devouring Details", "url": "https://devouringdetails.com/mantras", "image": "assets/tools/mantras-thumb.webp", "categories": ["Design","Inspiration"]},
   {"title": "Book of Shapes", "description": "Free library of customizable generative SVG patterns, exportable to Figma", "url": "https://bookofshapes.com/", "image": "assets/tools/book-of-shapes-thumb.webp", "categories": ["Design Resources", "Design","Inspiration"]},
