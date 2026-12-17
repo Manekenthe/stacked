@@ -11,6 +11,7 @@
    ========================================================================== */
 
 window.STACKED_TOOLS = [
+  {"title": "Cra", "description": "Free, open-source Arc replacement for macOS with spaces, split view and vertical tabs", "url": "https://crabrowser.app/", "image": "assets/tools/cra-thumb.webp", "categories": ["Productivity","Privacy & Security"]},
   {"title": "Mantras", "description": "Collection of short mantras on craft, focus and making things, from Devouring Details", "url": "https://devouringdetails.com/mantras", "image": "assets/tools/mantras-thumb.webp", "categories": ["Design","Inspiration"]},
   {"title": "Book of Shapes", "description": "Free library of customizable generative SVG patterns, exportable to Figma", "url": "https://bookofshapes.com/", "image": "assets/tools/book-of-shapes-thumb.webp", "categories": ["Design Resources", "Design","Inspiration"]},
   {"title": "Winkfold", "description": "Open-source library of animated SVG avatars generated from any name", "url": "https://winkfold.akoder.xyz/", "image": "assets/tools/winkfold-thumb.webp", "categories": ["Design Resources", "Design","Coding"]},
